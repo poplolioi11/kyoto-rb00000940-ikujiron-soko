@@ -1,0 +1,48 @@
+{
+ "cff-version": "1.2.0",
+ "message": "Please cite this version of the dataset.",
+ "type": "dataset",
+ "authors": [
+  {
+   "family-names": "Chu",
+   "given-names": "Chen-Yu",
+   "orcid": "https://orcid.org/0009-0003-9738-6914"
+  }
+ ],
+ "title": "《育児論》（京都大學富士川文庫 RB00000940，寫本） / Ikujiron — An Illustrated Japanese Draft on Child Care",
+ "version": "0.2.0",
+ "date-released": "2026-12-30",
+ "license": "CC-BY-4.0",
+ "repository-code": "https://github.com/poplolioi11/kyoto-rb00000940-ikujiron-soko",
+ "url": "https://github.com/poplolioi11/kyoto-rb00000940-ikujiron-soko/releases/tag/v0.2.0",
+ "keywords": [
+  "富士川文庫",
+  "Fujikawa Collection",
+  "京都大學",
+  "Kyoto University",
+  "育児論",
+  "Ikujiron",
+  "RB00000940",
+  "數位人文",
+  "Digital humanities",
+  "文獻學",
+  "Textual scholarship",
+  "日本醫籍",
+  "Japanese medical history",
+  "醫學史",
+  "History of Medicine",
+  "逐欄轉錄",
+  "Transcription",
+  "寫本",
+  "Manuscripts",
+  "假名",
+  "Kana",
+  "育兒",
+  "Child care",
+  "插圖",
+  "Illustration",
+  "草稿",
+  "Drafts",
+  "育兒論"
+ ]
+}

@@ -1,0 +1,563 @@
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>《育児論》（京都大學富士川文庫 RB00000940，寫本） / Ikujiron — An Illustrated Japanese Draft on Child Care</title>
+        <editor>Chu, Chen-Yu</editor>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Chu, Chen-Yu</publisher>
+        <date>2026-12-30</date>
+        <availability>
+          <p>CC BY 4.0 for editorial contributions only.</p>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <p>『育児論』（京都大学附属図書館所蔵）を翻刻・編集。 https://rmda.kulib.kyoto-u.ac.jp/item/rb00000940 館目未記撰者、抄年</p>
+      </sourceDesc>
+    </fileDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <ab>
+        <pb n="001" facs="https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00000940/canvas/p1"/>
+        <pb n="002" facs="https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00000940/canvas/p2"/>
+        <lb n="002R01"/>
+        <seg type="column" xml:id="u002R01">育児論</seg>
+        <pb n="003" facs="https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00000940/canvas/p3"/>
+        <lb n="003L01"/>
+        <seg type="column" xml:id="u003L01">育児論</seg>
+        <lb n="003L02"/>
+        <seg type="column" xml:id="u003L02">草稿</seg>
+        <pb n="004" facs="https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00000940/canvas/p4"/>
+        <lb n="004R01"/>
+        <seg type="column" xml:id="u004R01">一赤子生れ〖落〗れハ早く〖取〗あけてまつ口中を拭ひ汚穢〔けがれ〕を</seg>
+        <lb n="004R02"/>
+        <seg type="column" xml:id="u004R02">去るへし此〖けか〗れをのめハ百病の根〔もと〕となれハなり産湯〔うぶゆ〕を〖つか〗ふ</seg>
+        <lb n="004R03"/>
+        <seg type="column" xml:id="u004R03">迄ハ〖其〗父母のふるき肌着〔はたぎ〕にてつゝむをよしとす産湯の時ハ襖〔ふすま〕</seg>
+        <lb n="004R04"/>
+        <seg type="column" xml:id="u004R04">屏風等にてかこ〖み〗風の當らぬ様にすべし〖手〗早く取あ</seg>
+        <lb n="004R05"/>
+        <seg type="column" xml:id="u004R05">つかふをよしとす</seg>
+        <lb n="004L01"/>
+        <seg type="column" xml:id="u004L01">二凡〔およ〕そ初めて生るゝ赤児〔〖あかんぼう〗〕ハまだ肌膚固〔かた〕まらぬものなれは</seg>
+        <lb n="004L02"/>
+        <seg type="column" xml:id="u004L02">あんまり〖綿〗衣〔あつぎ〕をきせてハあしゝ〖過〗〔すぎ〕て</seg>
+        <lb n="004L03"/>
+        <seg type="column" xml:id="u004L03">却つて〖節〗骨を柔弱〔やはらか〕にして惡〔わる〕し</seg>
+        <lb n="004L04"/>
+        <seg type="column" xml:id="u004L04">時〔とき〕々にハ空を〖見せ〗少しハ風に觸るもよし</seg>
+        <lb n="004L05"/>
+        <seg type="column" xml:id="u004L05">天氣のよい正午頃〔ひるごろ〕ニハ〖温〗暖〔あたゝか〕い着物なぞ〖に〗のみ</seg>
+        <lb n="004L06"/>
+        <seg type="column" xml:id="u004L06">〖抱〗〖か〗して戸外〔〖そと〗〕に〖出〗〔だ〕して外〔そと〕を見せるべし</seg>
+        <lb n="004L07"/>
+        <seg type="column" xml:id="u004L07">〖左〗〔さ〕すれバ血〔ち〕や肉〔にく〕が早〔はや〕く固〔かた〕まり</seg>
+        <lb n="004L08"/>
+        <seg type="column" xml:id="u004L08">元氣〔げんき〕がよくなつて成人〔せいじん〕して</seg>
+        <lb n="004L09"/>
+        <seg type="column" xml:id="u004L09">無病〔むびやう〕の〖健康〗〔〖けんかう〗〕な人〔ひと〕とな〖れ〗ます</seg>
+        <pb n="005" facs="https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00000940/canvas/p5"/>
+        <lb n="005R01"/>
+        <seg type="column" xml:id="u005R01">三生〔うま〕れてより二月〔ふたつき〕目〔め〕ニハ赤児〔〖あかんぼう〗〕の眼〔め〕の瞳〔ひとみ〕が</seg>
+        <lb n="005R02"/>
+        <seg type="column" xml:id="u005R02">〖やう〗やく〖動〗〔〖うご〗〕き見〔み〕えて物〖を〗</seg>
+        <lb n="005R03"/>
+        <seg type="column" xml:id="u005R03">仰も〖俯〗も又〖馴〗〔〖なれ〗〕の〖き〗人〔ひと〕の〖顔〗〔かほ〕を〖認〗〔み〕る</seg>
+        <lb n="005R04"/>
+        <seg type="column" xml:id="u005R04">是迄見た〖事〗もない人が来〔き〕て</seg>
+        <lb n="005R05"/>
+        <seg type="column" xml:id="u005R05">「ヤヤよい〖お手〗〔て〕〖々〗どなぞあやし或〔ある〕ひハ</seg>
+        <lb n="005R06"/>
+        <seg type="column" xml:id="u005R06">〖ソレ〗コン〳〵さんだと狐〔きつね〕なぞの真似〔まね〕をして</seg>
+        <lb n="005R07"/>
+        <seg type="column" xml:id="u005R07">怖〔こは〕がらせてハ却〔かへ〕つて惡〔わる〕し殊〔こと〕に〖疳積〗〔〖かんしやく〗〕ある</seg>
+        <lb n="005R08"/>
+        <seg type="column" xml:id="u005R08">人〔ひと〕も〖ヲラ鬼〗〔〖おに〗〕さん怖〔こは〕い〖をぢ〗さんが来〔き〕</seg>
+        <lb n="005R09"/>
+        <seg type="column" xml:id="u005R09">〖ましよ〗と又馴〔〖なれ〗〕ぬ人〔ひと〕を指〔ゆび〕さし教〔をし〕ゆる</seg>
+        <lb n="005R10"/>
+        <seg type="column" xml:id="u005R10">〖類〗ハ〖皆〗が惡〔わる〕きものなり是等〔これら〕を以て小児驚〔おどろ〕き</seg>
+        <lb n="005R11"/>
+        <seg type="column" xml:id="u005R11">〖或〗ハ急病を發〔〖おこ〗〕して命を失〔うし〕ふ事あり恐〔おそ〕るべし</seg>
+        <lb n="005L01"/>
+        <seg type="column" xml:id="u005L01">四赤児〔あかんぼ〕生れてより五十日目〔め〕ニ腰〔こし〕の骨〔ほね〕が少〔すこ〕し</seg>
+        <lb n="005L02"/>
+        <seg type="column" xml:id="u005L02">固〔かた〕まつて来て坐〔すは〕ら〖ぬ〗と〖ゆふ〗心〔こゝろ〕があるもの</seg>
+        <lb n="005L03"/>
+        <seg type="column" xml:id="u005L03">なれど〖強〗く〖指教〗〔〖ごきよう〗〕する人赤児ニ</seg>
+        <lb n="005L04"/>
+        <seg type="column" xml:id="u005L04">おし坐〔すは〕〖る事〗を〖時々〗〔〖とき〳〵〗〕と教〔をし〕ゆべし</seg>
+        <lb n="005L05"/>
+        <seg type="column" xml:id="u005L05">若し無理〔むり〕に〖腰〗を折〔を〕〖らせ〗やると</seg>
+        <lb n="005L06"/>
+        <seg type="column" xml:id="u005L06">坐〔すは〕らせなどするハ却〔かへ〕つて惡〔わる〕し</seg>
+        <lb n="005L07"/>
+        <seg type="column" xml:id="u005L07">〖只〗坐〔すは〕〖蒲團〗を〖教〗〔をし〕ゆるつもりで〔〖のび〗〕</seg>
+        <lb n="005L08"/>
+        <seg type="column" xml:id="u005L08">〖立形〗〔〖ふぎやう〗〕〖なる〗肝要〔かんえう〕なり</seg>
+        <lb n="005L09"/>
+        <seg type="column" xml:id="u005L09">五〔○眉間の毛〕〔○二便の注意〕</seg>
+        <lb n="005L10"/>
+        <seg type="column" xml:id="u005L10">六〔○あくび〕六ノ下</seg>
+        <pb n="006" facs="https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00000940/canvas/p6"/>
+        <lb n="006R01"/>
+        <seg type="column" xml:id="u006R01">六ノ下産〔うぶ〕〖のち〗赤児〔あかんぼ〕も百日目〔め〕ニハ任脈〔〖にんみやく〗〕といふて體〔からだ〕のまん中〔なか〕の通〔とほ〕りニある</seg>
+        <lb n="006R02"/>
+        <seg type="column" xml:id="u006R02">大切の脈〖筋〗〔〖すぢ〗〕が漸く力〔ちから〕づいて来るものなれど〖よし〗づ〖て〗ハ</seg>
+        <lb n="006R03"/>
+        <seg type="column" xml:id="u006R03">〖屈〗〔かゞ〕んでゐて起〔おき〕〖たら〗獨〔ひと〕りせある</seg>
+        <lb n="006R04"/>
+        <seg type="column" xml:id="u006R04">心が自然〔しぜん〕とあるものなり〖其〗へ手を</seg>
+        <lb n="006R05"/>
+        <seg type="column" xml:id="u006R05">〖母親〗なりの傍〔そば〕も起〔おき〕てゐて屈んでゐ</seg>
+        <lb n="006R06"/>
+        <seg type="column" xml:id="u006R06">〖る〗遊〔あそび〕をしてやるがよし</seg>
+        <lb n="006R07"/>
+        <seg type="column" xml:id="u006R07">又〖老嫗〗〔〖ろうば〗〕といふて〖手の内に〗鈴などを</seg>
+        <lb n="006R08"/>
+        <seg type="column" xml:id="u006R08">〖知〗つ〖男〗〔をと〕子〔こ〕を〖ふ〗つてある者是</seg>
+        <lb n="006R09"/>
+        <seg type="column" xml:id="u006R09">〖弄〗〔〖もて〗〕ぶにも度〔ど〕があり〖息〗らせる事大体〔たいてい〕度〔ど〕のあるもの</seg>
+        <lb n="006R10"/>
+        <seg type="column" xml:id="u006R10">なれバ様〔〖さま〗〕子を見〔み〕とつけ氣〔き〕と考〔〖かんが〗〕つてやるがよし〖尤〗も可肝心〔かんじん〕なのハ</seg>
+        <lb n="006R11"/>
+        <seg type="column" xml:id="u006R11">〖手を〗〖驚〗〔〖おどろ〗〕〖か〗ぬ様といふて〖苦〗〔く〕し〖め〗ぬ様氣〔き〕よく氣をつけて加減〔かげん〕〔する事〕</seg>
+        <lb n="006L01"/>
+        <seg type="column" xml:id="u006L01">七ノ上生れて二百日目〔め〕より〖過〗〔すぎ〕ハやうやく</seg>
+        <lb n="006L02"/>
+        <seg type="column" xml:id="u006L02">〖脊〗〔〖せ〗〕の骨が固まつて来るものなり</seg>
+        <lb n="006L03"/>
+        <seg type="column" xml:id="u006L03">此後より〖すこし〗と〖座敷〗の内</seg>
+        <lb n="006L04"/>
+        <seg type="column" xml:id="u006L04">なぞを匍匐〔はらばひ〕させて見るがよし</seg>
+        <lb n="006L05"/>
+        <seg type="column" xml:id="u006L05">〖先〗は是も傍〔そば〕の人小児の機嫌〔きげん〕を</seg>
+        <lb n="006L06"/>
+        <seg type="column" xml:id="u006L06">取〔と〕り〴〵一〖所〗に〖匍〗〔〖は〗〕つてやる〖倣〗〔なら〕つて</seg>
+        <lb n="006L07"/>
+        <seg type="column" xml:id="u006L07">教〔をし〕ゆるが第一と〖す〗べし〖強〗〔〖しひ〗〕て無理〔むり〕に</seg>
+        <lb n="006L08"/>
+        <seg type="column" xml:id="u006L08">小児ニさせ〖放〗し〖置〗てあるハ危険〔あぶない〕〖の〗ありよく</seg>
+        <lb n="006L09"/>
+        <seg type="column" xml:id="u006L09">〖見〗〔み〕て〖やり〗て氣〔き〕よくやるべし</seg>
+        <lb n="006L10"/>
+        <seg type="column" xml:id="u006L10">○七ノ下</seg>
+        <pb n="007" facs="https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00000940/canvas/p7"/>
+        <lb n="007R01"/>
+        <seg type="column" xml:id="u007R01">九小児産れてより三百日目〔め〕ニ〖臏〗骨〔〖ひんこつ〗〕といふて足〔あし〕の</seg>
+        <lb n="007R02"/>
+        <seg type="column" xml:id="u007R02">脛〔すね〕の骨やう〳〵固〔かた〕まり獨りで立〔た〕て</seg>
+        <lb n="007R03"/>
+        <seg type="column" xml:id="u007R03">〖歩まん〗と〖する〗〖志〗〔〖こゝろざし〗〕ものなり此時〔このとき〕も</seg>
+        <lb n="007R04"/>
+        <seg type="column" xml:id="u007R04">母親ハ勿論世話をやく人〖中たり〗</seg>
+        <lb n="007R05"/>
+        <seg type="column" xml:id="u007R05">手傳〔〖てつだ〗〕ひ〖こそ〗例〔れい〕の「〖高〗イ〖〳〵〗〔〖たかい〗〕</seg>
+        <lb n="007R06"/>
+        <seg type="column" xml:id="u007R06">其間〔あひだ〕遊具〔〖ゆうぐ〗〕など</seg>
+        <lb n="007R07"/>
+        <seg type="column" xml:id="u007R07">だましつあやしつして</seg>
+        <lb n="007R08"/>
+        <seg type="column" xml:id="u007R08">歩行〔〖ほかう〗〕する事〔こと〕を教〔をし〕ゆべし</seg>
+        <lb n="007L01"/>
+        <seg type="column" xml:id="u007L01">産れて後一年たてバ腰の骨固まりいよ〳〵</seg>
+        <lb n="007L02"/>
+        <seg type="column" xml:id="u007L02">獨りで歩るき〖出〗し始〔は〕めるもの</seg>
+        <lb n="007L03"/>
+        <seg type="column" xml:id="u007L03">なり此時こそ歩行させるが肝要なれバ</seg>
+        <lb n="007L04"/>
+        <seg type="column" xml:id="u007L04">日に幾度となく歩る〖く事〗を教ゆるがよし</seg>
+        <lb n="007L05"/>
+        <seg type="column" xml:id="u007L05">小児生れて一年も經過〔〖すぎ〗〕バいと愛〔あい〕らしきもの〖故〗</seg>
+        <lb n="007L06"/>
+        <seg type="column" xml:id="u007L06">〖其〗〖母〗や〳〵〖傅〗〔〖もり〗〕やかしづく人</seg>
+        <lb n="007L07"/>
+        <seg type="column" xml:id="u007L07">あんまり可愛〔かあい〕がり過〔すぎ〕て</seg>
+        <lb n="007L08"/>
+        <seg type="column" xml:id="u007L08">〖懷抱〗〔〖だきかゝへ〗〕のみして歩らせざれハ</seg>
+        <lb n="007L09"/>
+        <seg type="column" xml:id="u007L09">まこと〖に〗筋骨〔〖損〗□〕の力を〔〖よはめ〗となるを〕⟦缺⟧〖脱〗げ</seg>
+        <lb n="007L10"/>
+        <seg type="column" xml:id="u007L10">る様なものにして却つて筋骨を〖挫傷〗〔〖そこなひ〗〕力〔ちから〕のつかぬもの〖に〗</seg>
+        <lb n="007L11"/>
+        <seg type="column" xml:id="u007L11">是ハよく〳〵注意〔きをつく〕べきものなり</seg>
+        <pb n="008" facs="https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00000940/canvas/p8"/>
+        <lb n="008R01"/>
+        <seg type="column" xml:id="u008R01">十小児ニ物〔もの〕を食〔くは〕せるハ上齒〔は〕の生〔は〕へ〖た〗時〔とき〕をもつて度〔ど〕とし</seg>
+        <lb n="008R02"/>
+        <seg type="column" xml:id="u008R02">〖置〗〔〖おく〗〕くがよし是〔これ〕天然〔てんねん〕の理〔り〕なりまた</seg>
+        <lb n="008R03"/>
+        <seg type="column" xml:id="u008R03">乳〔ち〕をのませるにも〖おの〗〳〵の規則〔きそく〕あり</seg>
+        <lb n="008R04"/>
+        <seg type="column" xml:id="u008R04">まづ二歳〔さい〕中〔〖ちう〗〕の〖内〗〔〖うち〗〕迄ハ乳〔ち〕を</seg>
+        <lb n="008R05"/>
+        <seg type="column" xml:id="u008R05">多くのませて外〔ほか〕の食〔しよく〕ハ少〔すこ〕し</seg>
+        <lb n="008R06"/>
+        <seg type="column" xml:id="u008R06">食〔くは〕させるがよし、三歳より四歳</seg>
+        <lb n="008R07"/>
+        <seg type="column" xml:id="u008R07">までハ食〔しよく〕の方〔はう〕をたんと食させ乳〔ち〕の方〔はう〕を</seg>
+        <lb n="008R08"/>
+        <seg type="column" xml:id="u008R08">少〔すく〕なく飲〔の〕むがよろし、五歳よりハ全〔〖まつた〗〕く</seg>
+        <lb n="008R09"/>
+        <seg type="column" xml:id="u008R09">乳〔ち〕をのませぬ方〔はう〕がよし乳をいつ迄も〖際限〗〔〖さいげん〗〕</seg>
+        <lb n="008R10"/>
+        <seg type="column" xml:id="u008R10">なく飲〔のま〕すこと〖却〗〔かへつ〕て〖多病〗〔〖たびやう〗〕虚弱〔きよじやく〕なるものなり</seg>
+        <lb n="008L01"/>
+        <seg type="column" xml:id="u008L01">十一小児よく物を食〔しよく〕するニ〖成り〗たらば〖成丈〗け右〔みぎ〕の手を</seg>
+        <lb n="008L02"/>
+        <seg type="column" xml:id="u008L02">用ひさせる様に教〔をし〕ゆべし是〔これ〕礼記〔れいき〕内則の〖伝〗</seg>
+        <lb n="008L03"/>
+        <seg type="column" xml:id="u008L03">なり又礼〔れい〕ハ食〔しよく〕ニ〖始〗まるといふ事あれバ</seg>
+        <lb n="008L04"/>
+        <seg type="column" xml:id="u008L04">三度〔ど〕の食ハ勿論〔もちろん〕間〔ま〕をく〖ふに〗も行儀〔ぎやうぎ〕</seg>
+        <lb n="008L05"/>
+        <seg type="column" xml:id="u008L05">よくせよと教ゆるこそ肝要なりまた</seg>
+        <lb n="008L06"/>
+        <seg type="column" xml:id="u008L06">小児ハ何を食ても〖う〗んと沢山〔たくさん〕じやとは</seg>
+        <lb n="008L07"/>
+        <seg type="column" xml:id="u008L07">決〔けつ〕して〖飽き〗たと自分〔じぶん〕ニハ〖申〗して</seg>
+        <lb n="008L08"/>
+        <seg type="column" xml:id="u008L08">〖言はぬ〗ものなれバ傍らの人能く〳〵目を</seg>
+        <lb n="008L09"/>
+        <seg type="column" xml:id="u008L09">つけて〖過〗〔すぎ〕ざる〖様〗ニすべし〖また〗極〔きま〕つ</seg>
+        <lb n="008L10"/>
+        <seg type="column" xml:id="u008L10">たる食〔しよく〕の外〔ほか〕ニ百〔〖あらゆる〗〕のものといふて雜菓子〔〖ざつくわし〗〕</seg>
+        <lb n="008L11"/>
+        <seg type="column" xml:id="u008L11">ものを與〔あた〕へるハ〖姑息〗〔〖こそく〗〕といへ甚〔はなはだ〕〖よ〗し〔からず〕△</seg>
+        <lb n="008L12"/>
+        <seg type="column" xml:id="u008L12">△此辺〔このへん〕ハ</seg>
+        <lb n="008L13"/>
+        <seg type="column" xml:id="u008L13">〖お〗母〔〖ふくろ〗〕乳〔〖う〗〕</seg>
+        <lb n="008L14"/>
+        <seg type="column" xml:id="u008L14">〖母〗〔ば〕傍〔そば〕ら</seg>
+        <lb n="008L15"/>
+        <seg type="column" xml:id="u008L15">の人〔ひと〕</seg>
+        <lb n="008L16"/>
+        <seg type="column" xml:id="u008L16">〖きび〗</seg>
+        <lb n="008L17"/>
+        <seg type="column" xml:id="u008L17">しく食物</seg>
+        <lb n="008L18"/>
+        <seg type="column" xml:id="u008L18">ニ規則〔きそく〕を</seg>
+        <lb n="008L19"/>
+        <seg type="column" xml:id="u008L19">〖して〗食〔くは〕さ</seg>
+        <lb n="008L20"/>
+        <seg type="column" xml:id="u008L20">せる様〔やう〕</seg>
+        <lb n="008L21"/>
+        <seg type="column" xml:id="u008L21">するが</seg>
+        <lb n="008L22"/>
+        <seg type="column" xml:id="u008L22">第〔だい〕一</seg>
+        <lb n="008L23"/>
+        <seg type="column" xml:id="u008L23">なるべし</seg>
+        <pb n="009" facs="https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00000940/canvas/p9"/>
+        <lb n="009R01"/>
+        <seg type="column" xml:id="u009R01">○七ノ下小児追〳〵智恵づきて家〔うち〕の</seg>
+        <lb n="009R02"/>
+        <seg type="column" xml:id="u009R02">物〔もの〕を見知つてきたらばまづ</seg>
+        <lb n="009R03"/>
+        <seg type="column" xml:id="u009R03">拍手〔てをうつ〕する事を教〔をし〕ゆべし是を</seg>
+        <lb n="009R04"/>
+        <seg type="column" xml:id="u009R04">俗〔ぞく〕ニ手打〔てうち〕〳〵といふ又〔また〕小児ニ好〔この〕まぬ</seg>
+        <lb n="009R05"/>
+        <seg type="column" xml:id="u009R05">物を與〔あた〕へんなどする時ハカブリ、イヤ〳〵</seg>
+        <lb n="009R06"/>
+        <seg type="column" xml:id="u009R06">なぞいふて頭〔かしら〕を振〔ふら〕せる事〔こと〕を</seg>
+        <lb n="009R07"/>
+        <seg type="column" xml:id="u009R07">教〔をし〕ゆべしイヤといふハ礼〔れい〕の字〔じ〕の</seg>
+        <lb n="009R08"/>
+        <seg type="column" xml:id="u009R08">和訓ニして我國〔わがくに〕でハ</seg>
+        <lb n="009R09"/>
+        <seg type="column" xml:id="u009R09">〖持統〗天皇〖御〗以來〔〖このかた〗〕の古〔ふる〕き礼〔れい〕なりといへバ</seg>
+        <lb n="009R10"/>
+        <seg type="column" xml:id="u009R10">是等〔これら〕を教〔をし〕ゆるハ尤〔もつと〕もよし⧖八</seg>
+        <lb n="009L01"/>
+        <seg type="column" xml:id="u009L01">十二小児の衣服〔きもの〕ハその</seg>
+        <lb n="009L02"/>
+        <seg type="column" xml:id="u009L02">父母〔ふぼ〕の〖身代〗〔しんだい〕</seg>
+        <lb n="009L03"/>
+        <seg type="column" xml:id="u009L03">にもよる物〔もの〕なれど</seg>
+        <lb n="009L04"/>
+        <seg type="column" xml:id="u009L04">なるべく〖おり〗ハ絹布〔けんぷ〕</seg>
+        <lb n="009L05"/>
+        <seg type="column" xml:id="u009L05">を肌〔はだ〕ニ着〔つ〕けぬがよし</seg>
+        <lb n="009L06"/>
+        <seg type="column" xml:id="u009L06">木綿〔もめん〕を用〔もち〕ゆる方〔はう〕</seg>
+        <lb n="009L07"/>
+        <seg type="column" xml:id="u009L07">尤〔もつと〕も小児〔せうに〕ニハ</seg>
+        <lb n="009L08"/>
+        <seg type="column" xml:id="u009L08">適當〔てきたう〕なるべし</seg>
+        <pb n="010" facs="https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00000940/canvas/p10"/>
+        <lb n="010R01"/>
+        <seg type="column" xml:id="u010R01">十三小児の衣服〔いふく〕ハ輕〔かる〕くて〖馳〗走〔〖はし〗〕りニ便利〔べんり〕なるやう</seg>
+        <lb n="010R02"/>
+        <seg type="column" xml:id="u010R02">仕立〔したて〕て着〔き〕せるがよろしまづ脇〔わき〕アケといふて</seg>
+        <lb n="010R03"/>
+        <seg type="column" xml:id="u010R03">袖〔そで〕のつけ際〔きは〕の下〔した〕の所〔ところ〕をあけて袖〔そで〕ハ</seg>
+        <lb n="010R04"/>
+        <seg type="column" xml:id="u010R04">大きなる方〔はう〕よし俗〔ぞく〕にこれを</seg>
+        <lb n="010R05"/>
+        <seg type="column" xml:id="u010R05">八ツ口〔ぐち〕をあけるといふ</seg>
+        <lb n="010R06"/>
+        <seg type="column" xml:id="u010R06">又〔また〕小児〔こども〕の衣服ハ附紐〔つけひも〕といふて紐〔ひも〕を</seg>
+        <lb n="010R07"/>
+        <seg type="column" xml:id="u010R07">つけて別〔べつ〕ニ帯〔おび〕を〆させず此附紐〔つけひも〕も</seg>
+        <lb n="010R08"/>
+        <seg type="column" xml:id="u010R08">極〔ごく〕緩〔ゆる〕く結〔むす〕んで置〔おく〕がよし是〔これ〕ハ何〔なん〕の</seg>
+        <lb n="010R09"/>
+        <seg type="column" xml:id="u010R09">〖爲〗〔〖ため〗〕なる〖人といふと〗小児ハ熱〔ねつ〕の強〔つよ〕きもの〖ゆへ〗</seg>
+        <lb n="010R10"/>
+        <seg type="column" xml:id="u010R10">あまり附紐を堅〔かた〕く〆てハ熱を包〔つゝ〕み込〔こ〕むの道理〔だうり〕なれバ△</seg>
+        <lb n="010R11"/>
+        <seg type="column" xml:id="u010R11">△〖時々〗〔〖とき〳〵〗〕其ひもを〖結〗〔むす〕ばす</seg>
+        <lb n="010R12"/>
+        <seg type="column" xml:id="u010R12">〖廻〗〔〖まは〗〕をつけて後〔〖うし〗〕ろに</seg>
+        <lb n="010R13"/>
+        <seg type="column" xml:id="u010R13">〖括〗〔〖くゝ〗〕んでやるべし</seg>
+        <lb n="010L01"/>
+        <seg type="column" xml:id="u010L01">〖奴等〗の如く付紐〔つけひも〕ばかりを〆させ</seg>
+        <lb n="010L02"/>
+        <seg type="column" xml:id="u010L02">置きて漸やく三四歳ニなりし時</seg>
+        <lb n="010L03"/>
+        <seg type="column" xml:id="u010L03">大人〔おとな〕の〆る帯〔おび〕を初〔はじ〕めて〆め</seg>
+        <lb n="010L04"/>
+        <seg type="column" xml:id="u010L04">させるが即〔すなは〕ち〖帯祝〗〔〖おびいはひ〗〕といふべし</seg>
+        <lb n="010L05"/>
+        <seg type="column" xml:id="u010L05">〖成人〗〔せいじん〕ニ及〔およ〕び肌膚全〔まつた〕く備〔そな〕はり固〔かた〕まりて</seg>
+        <lb n="010L06"/>
+        <seg type="column" xml:id="u010L06">筋骨も丈夫〔ぢやうぶ〕の方〔はう〕ニ〖趣〗〔おもむ〕くものなれバ</seg>
+        <lb n="010L07"/>
+        <seg type="column" xml:id="u010L07">腹〔はら〕を少〔すこ〕し堅〔かた〕く〆〖たる〗ハ差支〔さしつかへ〕なく</seg>
+        <lb n="010L08"/>
+        <seg type="column" xml:id="u010L08">〖かく〗邪風〔じやふう〕寒〖氣〗も〖あたら〗ざれバ</seg>
+        <lb n="010L09"/>
+        <seg type="column" xml:id="u010L09">〖益〗〔よ〕くなるなりと心得〔こゝろえ〕べし</seg>
+        <lb n="010L10"/>
+        <seg type="column" xml:id="u010L10">〔□〕</seg>
+        <pb n="011" facs="https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00000940/canvas/p11"/>
+        <lb n="011R01"/>
+        <seg type="column" xml:id="u011R01">十五昔〔むか〕しより髪置〔かみおき〕の</seg>
+        <lb n="011R02"/>
+        <seg type="column" xml:id="u011R02">祝〔いは〕ひ〖あり〗て</seg>
+        <lb n="011R03"/>
+        <seg type="column" xml:id="u011R03">小児三歳の十一月ニ</seg>
+        <lb n="011R04"/>
+        <seg type="column" xml:id="u011R04">髪〔かみ〕を〖そり〗めて〔〖生〗□〕が〖る〗慣〔ならはし〕</seg>
+        <lb n="011R05"/>
+        <seg type="column" xml:id="u011R05">の〖根〗〖となる〗なり</seg>
+        <lb n="011R06"/>
+        <seg type="column" xml:id="u011R06">是〔これ〕ハやうやく小児の身〖體〗が具足〔そなはり〕し</seg>
+        <lb n="011R07"/>
+        <seg type="column" xml:id="u011R07">〖血氣〗〔〖けつき〗〕も稍〔やゝ〕〖充實〗して〖来れ〗バ髪〔かみ〕を生〔はや〕</seg>
+        <lb n="011R08"/>
+        <seg type="column" xml:id="u011R08">して追〔おひ〕〳〵大人〔おとな〕の道ニ近〔ちか〕づく</seg>
+        <lb n="011R09"/>
+        <seg type="column" xml:id="u011R09">相〖圖〗〔〖あひづ〗〕のよしあり</seg>
+        <lb n="011R10"/>
+        <seg type="column" xml:id="u011R10">□十六</seg>
+        <lb n="011R11"/>
+        <seg type="column" xml:id="u011R11">〔〖日〗枝大神〕</seg>
+        <lb n="011L01"/>
+        <seg type="column" xml:id="u011L01">十四小児四五歳の頃までは頭ニ芥子〔けし〕或〔ある〕ひハ奴〔やつこ〕など</seg>
+        <lb n="011L02"/>
+        <seg type="column" xml:id="u011L02">いふ物〔もの〕を殘〔のこ〕して天窓〔あたま〕の〖ところ〗の月代〔さかやき〕を</seg>
+        <lb n="011L03"/>
+        <seg type="column" xml:id="u011L03">バ剃〔そり〕のこして置〔お〕くが〖宜〗なり是〔これ〕も月ニ四五度〔たび〕</seg>
+        <lb n="011L04"/>
+        <seg type="column" xml:id="u011L04">〔芥子奴〔やつこ〕の〖毛〗も〕ハ剃〔そつ〕てやるがよろし</seg>
+        <lb n="011L05"/>
+        <seg type="column" xml:id="u011L05">是ハ何故といふニすべて小児ハ〖發生〗〔〖はつせい〗〕の</seg>
+        <lb n="011L06"/>
+        <seg type="column" xml:id="u011L06">陽氣〔やうき〕盛〔さか〕んにして頗る熱〖候〗〔〖ねつこう〗〕〖を〗持〔もつ〕</seg>
+        <lb n="011L07"/>
+        <seg type="column" xml:id="u011L07">なれバ髪をあまり〖長〗〔なが〕くして置〔お〕くのハ此〖自然〗〔しぜん〕の</seg>
+        <lb n="011L08"/>
+        <seg type="column" xml:id="u011L08">〖陽〗氣〖發生〗をさし〖障碍〗〔〖しやうがい〗〕⟦缺⟧ニ氣候〔きかう〕ニ依〔よ〕り</seg>
+        <lb n="011L09"/>
+        <seg type="column" xml:id="u011L09">されバ皮膚〔ひふ〕も剃〔そり〕あと〖疵〗の〖さし〗頭瘡〔づさう〕〖およひ〗膿〖腫〗〔〖うみ〗〕を生〔しやう〕し</seg>
+        <lb n="011L10"/>
+        <seg type="column" xml:id="u011L10">またハ熱〔ねつ〕〖より〗〖瘡癬〗〔〖さうせん〗〕で〖醫〗〔〖いしや〗〕などと〖いふこと〗を〖起〗〔おこ〕して急病〔きうびやう〕〖あらはれて〗</seg>
+        <lb n="011L11"/>
+        <seg type="column" xml:id="u011L11">困らせるものなり時〔とき〕〳〵月代を剃〔そ〕れバ元氣爽〔さはや〕かにして急病〔きうびやう〕も〖退〗し</seg>
+        <pb n="012" facs="https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00000940/canvas/p12"/>
+        <lb n="012R01"/>
+        <seg type="column" xml:id="u012R01">十七毎年春ニなれバ男児〔をとこのこ〕ハ破魔弓〔はまゆみ〕</seg>
+        <lb n="012R02"/>
+        <seg type="column" xml:id="u012R02">女児〔をんなのこ〕ハ羽子板〔はごいた〕を持〔も〕つて遊〔あそ〕ぶ</seg>
+        <lb n="012R03"/>
+        <seg type="column" xml:id="u012R03">是ハ〖天井地運〗矢の意にして</seg>
+        <lb n="012R04"/>
+        <seg type="column" xml:id="u012R04">男子ハ弓矢をとりて</seg>
+        <lb n="012R05"/>
+        <seg type="column" xml:id="u012R05">勇〔いさ〕ましき〖御〗〔〖おん〗〕らきをなし</seg>
+        <lb n="012R06"/>
+        <seg type="column" xml:id="u012R06">女児〔をんなのこ〕ハ追羽根などいひて</seg>
+        <lb n="012R07"/>
+        <seg type="column" xml:id="u012R07">〖遊〗〔〖あそ〗〕ぶ〖心身〗〔〖しんしん〗〕を〖調和〗〔〖てうわ〗〕と健〔すこやか〕ニ</seg>
+        <lb n="012R08"/>
+        <seg type="column" xml:id="u012R08">する〖ハ〗遊〔あそ〕ひてよく〖熱〗〔〖ねつ〗〕を〖洩〗〔もら〕して</seg>
+        <lb n="012R09"/>
+        <seg type="column" xml:id="u012R09">無病〔むびやう〕の基〔もと〕なり</seg>
+        <lb n="012L01"/>
+        <seg type="column" xml:id="u012L01">小児の〖好〗〔〖この〗〕める紙鳶〔たこ〕を揚〔あげ〕るハ〖是實〗〔〖これじつ〗〕ニ</seg>
+        <lb n="012L02"/>
+        <seg type="column" xml:id="u012L02">〖仰〗〔〖あふ〗〕つて氣〔き〕を吐き風ニ當〔あた〕つて熱を</seg>
+        <lb n="012L03"/>
+        <seg type="column" xml:id="u012L03">泄すの理〔り〕ニ適〔かな〕ひ至〔いた〕つてよき遊戯〔あそび〕な</seg>
+        <lb n="012L04"/>
+        <seg type="column" xml:id="u012L04">れバ怪我〔けが〕せぬやうニ程〔ほど〕よくすべし</seg>
+        <lb n="012L05"/>
+        <seg type="column" xml:id="u012L05">十八男児〔をとこのこ〕五六歳になると〖同じ〗年の友達〔ともだち〕を集〔あつ〕め</seg>
+        <lb n="012L06"/>
+        <seg type="column" xml:id="u012L06">〖殿さま〗ゴツコ、オ馬〔うま〕ゴツコなどいふ</seg>
+        <lb n="012L07"/>
+        <seg type="column" xml:id="u012L07">戲〔たはむ〕れをして遊〔あそ〕ぶまた</seg>
+        <lb n="012L08"/>
+        <seg type="column" xml:id="u012L08">〖手拭〗〔〖てぬぐひ〗〕合せを鎧〔よろひ〕とし〖大きさ〗を</seg>
+        <lb n="012L09"/>
+        <seg type="column" xml:id="u012L09">〖旗〗〔〖はた〗〕を〖ふり〗して戰〔いく〕さの學〔まな〕びをなし竹馬ニ乗〔の〕りて駈〔かけ〕るなど至極〔しごく〕</seg>
+        <lb n="012L10"/>
+        <seg type="column" xml:id="u012L10">足〔あし〕の運〔はこ〕びを健康〔けんかう〕ニするの媒〔なかだち〕として危險〔あぶなく〕なき様〔やう〕〖極〗〔〖きは〗〕めて〖好〗〔〖よろし〗〕けれ〖し〗</seg>
+        <pb n="013" facs="https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00000940/canvas/p13"/>
+        <lb n="013R01"/>
+        <seg type="column" xml:id="u013R01">十九女の児〔こ〕の〖玩弄〗〔〖もてあそび〗〕ハすべてやさしきものにして</seg>
+        <lb n="013R02"/>
+        <seg type="column" xml:id="u013R02">炊事〔すいじ〕するに〖土物〗〔〖つちもの〗〕作〔つく〕りて〖土間〗〔どま〕ニ</seg>
+        <lb n="013R03"/>
+        <seg type="column" xml:id="u013R03">〖薪〗〔〖たきぎ〗〕を割り飯炊〔めしたき〕の真似〔まね〕或〔ある〕ひハ</seg>
+        <lb n="013R04"/>
+        <seg type="column" xml:id="u013R04">板〔いた〕ニ絲〔いと〕を巻〔ま〕て布〔ぬの〕を〖織〗〔〖お〗〕るの</seg>
+        <lb n="013R05"/>
+        <seg type="column" xml:id="u013R05">遊びをするもよしまたお〖隣〗〔〖とな〗〕りゴツコと</seg>
+        <lb n="013R06"/>
+        <seg type="column" xml:id="u013R06">いふてお互ひ〔たがひ〕ニ時候〔じこう〕の贈答〔〖ぞうたう〗〕をなし</seg>
+        <lb n="013R07"/>
+        <seg type="column" xml:id="u013R07">礼〖儀〗〔〖れいぎ〗〕を〖學〗〔〖まな〗〕ぶる事〔こと〕ハ〖江湖〗〔〖こうこ〗〕の</seg>
+        <lb n="013R08"/>
+        <seg type="column" xml:id="u013R08">交際〔つきあひ〕を〖整〗〔〖とゝの〗〕へる〖に宜〗〔よろ〕くて</seg>
+        <lb n="013R09"/>
+        <seg type="column" xml:id="u013R09">大人〔おとな〕ニなつてからの世〖俗〗〔せぞく〕〖養〗</seg>
+        <lb n="013R10"/>
+        <seg type="column" xml:id="u013R10">〖成〗を〖習〗〔〖なら〗〕ふの階梯〔〖かいてい〗〕とも</seg>
+        <lb n="013R11"/>
+        <seg type="column" xml:id="u013R11">いふべし或〔ある〕ハ児戯〔〖じぎ〗〕の如〔ごと〕く△</seg>
+        <lb n="013R12"/>
+        <seg type="column" xml:id="u013R12">〔〖よ〗□〖ん〗〕</seg>
+        <lb n="013R13"/>
+        <seg type="column" xml:id="u013R13">〔〖よ〗□〖し〗〕</seg>
+        <lb n="013R14"/>
+        <seg type="column" xml:id="u013R14">△小児ハ土〔つち〕と〖親〗〔〖した〗〕し</seg>
+        <lb n="013R15"/>
+        <seg type="column" xml:id="u013R15">を〖友〗と〖群集〗〔□〕し</seg>
+        <lb n="013R16"/>
+        <seg type="column" xml:id="u013R16">〖時〗ハその鬱〔うつ〕</seg>
+        <lb n="013R17"/>
+        <seg type="column" xml:id="u013R17">毒〔どく〕の氣〔き〕</seg>
+        <lb n="013R18"/>
+        <seg type="column" xml:id="u013R18">を散〔〖さん〗〕</seg>
+        <lb n="013R19"/>
+        <seg type="column" xml:id="u013R19">〖ず〗</seg>
+        <lb n="013R20"/>
+        <seg type="column" xml:id="u013R20">〖安眠〗〔〖あんみん〗〕</seg>
+        <lb n="013R21"/>
+        <seg type="column" xml:id="u013R21">ありて</seg>
+        <lb n="013R22"/>
+        <seg type="column" xml:id="u013R22">〖いふ〗〖時〗</seg>
+        <lb n="013R23"/>
+        <seg type="column" xml:id="u013R23">〖遊〗ぶこと</seg>
+        <lb n="013R24"/>
+        <seg type="column" xml:id="u013R24">佳し</seg>
+        <lb n="013L01"/>
+        <seg type="column" xml:id="u013L01">廿礼記内則ニ兒子六歳ニして數と方と</seg>
+        <lb n="013L02"/>
+        <seg type="column" xml:id="u013L02">の名を教へ一十百千万位の名〔な〕九々の〔數〔かず〕を〕</seg>
+        <lb n="013L03"/>
+        <seg type="column" xml:id="u013L03">教へ東西南北天地〔てんち〕上下を覚〔おぼ〕へさ</seg>
+        <lb n="013L04"/>
+        <seg type="column" xml:id="u013L04">せるハ當時〔とうじ〕小學校〔せうがくかう〕の設けあれバ</seg>
+        <lb n="013L05"/>
+        <seg type="column" xml:id="u013L05">何〔なに〕も教〔をし〕へハ〖あれ〗ど小児を育〔そだ〕て</seg>
+        <lb n="013L06"/>
+        <seg type="column" xml:id="u013L06">るニハ〖缺〗〔か〕くべからざるものなれは〔〖記しおく〗〕</seg>
+        <lb n="013L07"/>
+        <seg type="column" xml:id="u013L07">また男女七歳ニして席〔せき〕を同〔おな〕じ</seg>
+        <lb n="013L08"/>
+        <seg type="column" xml:id="u013L08">ふせずとハ〖説〗にも〖ある〗</seg>
+        <lb n="013L09"/>
+        <seg type="column" xml:id="u013L09">なり〖然〗〔しか〕れバ七歳ニなりたらバ</seg>
+        <lb n="013L10"/>
+        <seg type="column" xml:id="u013L10">兄弟〔きやうだい〕なれど〖姉妹〗〔〖しまい〗〕なれど同〔おな〕じも男女〔〖なんによ〗〕と△</seg>
+        <lb n="013L11"/>
+        <seg type="column" xml:id="u013L11">〔一二三〕</seg>
+        <lb n="013L12"/>
+        <seg type="column" xml:id="u013L12">〔四五六〕</seg>
+        <lb n="013L13"/>
+        <seg type="column" xml:id="u013L13">⧖といふ數〔すう〕</seg>
+        <lb n="013L14"/>
+        <seg type="column" xml:id="u013L14">を知〔し〕るべし</seg>
+        <lb n="013L15"/>
+        <seg type="column" xml:id="u013L15">六七歳ニして</seg>
+        <lb n="013L16"/>
+        <seg type="column" xml:id="u013L16">學校ニ入門〔にふもん〕さ</seg>
+        <lb n="013L17"/>
+        <seg type="column" xml:id="u013L17">せ良師〔りやうし〕を選〔えら〕み</seg>
+        <lb n="013L18"/>
+        <seg type="column" xml:id="u013L18">教〔をし〕へ導〔みちび〕く</seg>
+        <lb n="013L19"/>
+        <seg type="column" xml:id="u013L19">べし</seg>
+        <lb n="013L20"/>
+        <seg type="column" xml:id="u013L20">△別〔べつ〕にして</seg>
+        <lb n="013L21"/>
+        <seg type="column" xml:id="u013L21">△〖ちがへて〗食事〔しよくじ〕</seg>
+        <lb n="013L22"/>
+        <seg type="column" xml:id="u013L22">をさせるにも同〔おな〕じ</seg>
+        <lb n="013L23"/>
+        <seg type="column" xml:id="u013L23">器〔うつは〕を使〔つか〕ふべからず</seg>
+        <lb n="013L24"/>
+        <seg type="column" xml:id="u013L24">〖是〗〔〖これ〗〕より男女別〔べつ〕ある⧖</seg>
+        <pb n="014" facs="https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00000940/canvas/p14"/>
+        <lb n="014R01"/>
+        <seg type="column" xml:id="u014R01">⧖八カヒグリ〳〵とて〖左右〗の手足〔てあし〕を運動〔〖うんどう〗〕させ或ハ</seg>
+        <lb n="014R02"/>
+        <seg type="column" xml:id="u014R02">〖手〗〔て〕イ〳〵といふて手を〖上髙〗〔たか〕く擧〔あげ〕させ</seg>
+        <lb n="014R03"/>
+        <seg type="column" xml:id="u014R03">又〔また〕トツトノメ〳〵と云て右〔みぎ〕の人さし指〔ゆび〕にて</seg>
+        <lb n="014R04"/>
+        <seg type="column" xml:id="u014R04">左りの掌〔てのひら〕をつゝき或ひハ〖反〗〔〖かへ〗〕て右の</seg>
+        <lb n="014R05"/>
+        <seg type="column" xml:id="u014R05">手を〖伸す〗ものなり〖是らハ〗〖遊〗〔〖あそ〗〕びなり</seg>
+        <lb n="014R06"/>
+        <seg type="column" xml:id="u014R06">是をむづかしくいへバ關節筋脈を</seg>
+        <lb n="014R07"/>
+        <seg type="column" xml:id="u014R07">強からしむるの一術なりやわらかニ</seg>
+        <lb n="014R08"/>
+        <seg type="column" xml:id="u014R08">〖いふ時ハ〗關節〔ふし〳〵〕の〖滯〗りを〖活〗〔〖よ〗〕くし</seg>
+        <lb n="014R09"/>
+        <seg type="column" xml:id="u014R09">筋骨の血〔ち〕の巡〔めぐ〕りをよくさせる</seg>
+        <lb n="014R10"/>
+        <seg type="column" xml:id="u014R10">肝心〔かんじん〕の〖秘戯〗〔〖あそび〗〕と知〔し〕るべし</seg>
+        <lb n="014L01"/>
+        <seg type="column" xml:id="u014L01">□小児三四才になりてよく歩〔ある〕〖く様に〗ならバ夏〔なつ〕ハ陶器〔やきもの〕の鉢〔はち〕</seg>
+        <lb n="014L02"/>
+        <seg type="column" xml:id="u014L02">十六或ひハ金盥〔かなだらひ〕などニ水を入れその傍〔かたは〕らに坐〔すは〕らせ小児〔こども〕ニ</seg>
+        <lb n="014L03"/>
+        <seg type="column" xml:id="u014L03">自由〔じゆう〕ニその水の中〔なか〕へ手〔て〕を入れさせ掻廻〔かきまは〕させるがよし俗〔ぞく〕ニ</seg>
+        <lb n="014L04"/>
+        <seg type="column" xml:id="u014L04">是を水いぢりといふ小児ハ生育〔そだつ〕初〔はじ〕めの勢〔〖いきほ〗〕ひあつて多く熱</seg>
+        <lb n="014L05"/>
+        <seg type="column" xml:id="u014L05">〖浮きし〗ものなれバ寒水〔つめたきみづ〕ニ手〔て〕を冷〔ひや〕させれバ浮熱を散〔さん〕じて</seg>
+        <lb n="014L06"/>
+        <seg type="column" xml:id="u014L06">涼氣〔りやうき〕を心ニ通じさせ〖藥〗を用ひずして〖藥〗と〖なる〗なり</seg>
+        <lb n="014L07"/>
+        <seg type="column" xml:id="u014L07">昔しハ水を〖汲〗し器〔うつは〕の中〔なか〕へ一銭の〖銭〗〔〖ぜに〗〕に〔〖六つ七つ〗〕木の〖箸〗〔はし〕を細き縄〔なは〕</seg>
+        <lb n="014L08"/>
+        <seg type="column" xml:id="u014L08">にて一ツ宛〔づつ〕結びつけしを持たせて水〔みづ〕の中〔なか〕とボノチヤ〳〵と</seg>
+        <lb n="014L09"/>
+        <seg type="column" xml:id="u014L09">〖投込〗〔〖なげこみ〗〕て水の〖声〗〔こゑ〕をさせてその音〔おと〕を〖聞〗〔きか〕せしものなるよし</seg>
+        <lb n="014L10"/>
+        <seg type="column" xml:id="u014L10">是も涼氣を心ニ送〔おく〕〖へき〗⟦缺⟧せ四肢を健康〔けんかう〕ニする〖功〗〔〖こう〗〕あるべし</seg>
+        <pb n="015" facs="https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00000940/canvas/p15"/>
+      </ab>
+    </body>
+  </text>
+</TEI>
